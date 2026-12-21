@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://reininghorsevideos.com/sitemap.xml
+Sitemap: https://www.reininghorsevideos.com/sitemap.xml
  
